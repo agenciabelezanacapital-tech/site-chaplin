@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaplin Barbearia - Asa Sul | Barbearia masculina em Brasília</title>
+  <meta
+    name="description"
+    content="Barbearia na 116 Sul, em Brasília. Corte, barba na navalha, tratamentos, cerveja gelada e fliperama. Agende pelo WhatsApp."
+  />
+
+  <!-- Google Fonts: Playfair Display (títulos) + Inter (corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ==================== HEADER FIXO ==================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="header__brand">Chaplin Barbearia</a>
+
+      <!-- Botão hambúrguer (visível no mobile) -->
+      <button
+        class="header__toggle"
+        id="navToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li>
+            <!-- Link de contato via WhatsApp -->
+            <a
+              class="nav__link js-whatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Contato</a
+            >
+          </li>
+          <li>
+            <a
+              class="nav__link"
+              href="https://www.instagram.com/chaplinbarbearia"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <!-- TROCAR IMAGEM: substituir a URL do Unsplash abaixo (background-image no .hero via CSS)
+         pela foto real da fachada/interior da barbearia. -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title reveal">Chaplin Barbearia - Asa Sul</h1>
+        <p class="hero__subtitle reveal">📍CLS 116 BL C LOJA 15 - Asa Sul</p>
+        <button class="btn btn--primary js-whatsapp reveal">
+          Agende seu horário
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== POR QUE CHAPLIN ==================== -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__text">
+          <span class="eyebrow reveal">A Chaplin</span>
+          <h2 class="section__title reveal">
+            Um corte bem feito, sem pressa e do seu jeito
+          </h2>
+          <p class="reveal">
+            A gente fica na 116 Sul e virou parada certa de quem gosta de sair
+            da barbearia com o visual em dia e a cabeça mais leve. Aqui ninguém
+            te empurra pra fila: você senta, toma alguma coisa, conversa (ou fica
+            no seu canto) e deixa o resto com a gente.
+          </p>
+          <p class="reveal">
+            Cada barbeiro presta atenção no que você quer de verdade, do formato
+            do corte ao acabamento da barba. Se você chegou sem ideia nenhuma,
+            tranquilo, a gente ajuda a escolher. No fim, o que importa é você
+            gostar do que vê no espelho.
+          </p>
+          <button class="btn btn--primary js-whatsapp reveal">
+            Agende seu horário
+          </button>
+        </div>
+
+        <!-- Foto real do ambiente/estações com espelhos (images/espelhos.avif) -->
+        <div class="about__image reveal">
+          <img
+            src="images/espelhos.avif"
+            alt="Estações de atendimento com espelhos na Chaplin Barbearia"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== O QUE NOS TORNA DIFERENTES ==================== -->
+    <section class="section differentials" id="diferenciais">
+      <div class="container">
+        <span class="eyebrow reveal center">Por que voltar</span>
+        <h2 class="section__title center reveal">O que você encontra por aqui</h2>
+
+        <div class="cards">
+          <!-- Card: ícone SVG inline + título + descrição -->
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 100-8 4 4 0 000 8z"/><path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/></svg>
+            </span>
+            <h3 class="card__title">Atendimento no seu tempo</h3>
+            <p>A gente escuta antes de pegar a máquina. Seu corte sai do seu jeito, não de um molde pronto.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9H22l-5.8 4.3 2.2 7-6.4-4.5L5.6 20l2.2-7L2 8.9h7.6z"/></svg>
+            </span>
+            <h3 class="card__title">Barbeiro que manja</h3>
+            <p>Time que curte o que faz e tem prática tanto no clássico quanto no que está em alta.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <h3 class="card__title">Lugar que dá vontade de ficar</h3>
+            <p>Espaço confortável e bem cuidado, do tipo que faz você relaxar de verdade.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a3 3 0 010 6h-1"/><path d="M4 8h14v6a5 5 0 01-5 5H9a5 5 0 01-5-5V8z"/><path d="M8 2v2M12 2v2M16 2v2"/></svg>
+            </span>
+            <h3 class="card__title">Cerveja gelada e café bom</h3>
+            <p>Uma gelada ou um cafezinho pra acompanhar enquanto você fica na cadeira.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M7 12h2M8 11v2"/><circle cx="16" cy="11" r="1"/><circle cx="18.5" cy="13.5" r="1"/></svg>
+            </span>
+            <h3 class="card__title">Fliperama ligado</h3>
+            <p>Sim, tem fliperama. A espera passa voando e ainda rende boas partidas.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg>
+            </span>
+            <h3 class="card__title">Conhecida na Asa Sul</h3>
+            <p>Boa parte de quem chega veio na indicação de outro cliente. Isso já diz bastante.</p>
+          </article>
+        </div>
+
+        <div class="center reveal" style="margin-top: 3rem">
+          <button class="btn btn--primary js-whatsapp">
+            Quero marcar um horário
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== NOSSOS SERVIÇOS ==================== -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <span class="eyebrow reveal center">Serviços</span>
+        <h2 class="section__title center reveal">
+          Do corte à barba, tudo num lugar só
+        </h2>
+        <p class="section__intro reveal">
+          Cada serviço sai adaptado ao seu estilo. A gente junta o jeito
+          tradicional de fazer com o que está bombando agora, sem enrolação.
+        </p>
+
+        <div class="services__grid">
+          <article class="service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg>
+            </span>
+            <h3 class="service__title">Corte Masculino</h3>
+            <p>Clássico, moderno ou aquele seu de sempre. Feito com capricho e acabamento certinho na nuca e nas laterais.</p>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4c0 5 1 9 3 11 1.5 1.5 3.5 2 5 2s3.5-.5 5-2c2-2 3-6 3-11"/><path d="M12 17v3"/></svg>
+            </span>
+            <h3 class="service__title">Barba na Navalha</h3>
+            <p>Toalha quente, navalha e produtos bons. Sua barba sai alinhada, macia e do jeito que você curte.</p>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 3v6c0 5-3 8-7 11-4-3-7-6-7-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <h3 class="service__title">Combat Treatment</h3>
+            <p>Tratamento pro couro cabeludo: ajuda a segurar caspa e oleosidade e deixa o cabelo mais saudável.</p>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16v3a4 4 0 01-4 4H8a4 4 0 01-4-4z"/><path d="M6 13V6a2 2 0 012-2h1a2 2 0 012 2"/><path d="M15 9c0-1 .8-1.5 1.5-2"/><path d="M18 9c0-1 .8-1.5 1.5-2"/></svg>
+            </span>
+            <h3 class="service__title">Spa dos Pés</h3>
+            <p>Um cuidado a mais pros pés pra você relaxar enquanto está por aqui. Experimenta uma vez pra entender.</p>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9H22l-5.8 4.3 2.2 7-6.4-4.5L5.6 20l2.2-7L2 8.9h7.6z"/></svg>
+            </span>
+            <h3 class="service__title">Combo Completo Chaplin</h3>
+            <p>Corte, barba e tratamento no mesmo dia. O pacote fechado pra sair daqui novo em folha.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== O ESPAÇO CHAPLIN (GALERIA) ==================== -->
+    <!-- Galeria com fotos reais do espaço e dos serviços (pasta images/) -->
+    <section class="section gallery" id="espaco">
+      <div class="container">
+        <span class="eyebrow reveal center">O Espaço</span>
+        <h2 class="section__title center reveal">Dá uma olhada em como é por aqui</h2>
+        <p class="section__intro reveal">
+          Barba na navalha, uma gelada na mão e o fliperama ligado. É mais ou
+          menos essa a vibe de quem senta na cadeira da Chaplin.
+        </p>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item reveal">
+            <img src="images/barba.avif" alt="Serviço de barba premium na Chaplin Barbearia" loading="lazy" />
+            <figcaption>Barba premium</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/tratamento.avif" alt="Tratamento capilar e de couro cabeludo" loading="lazy" />
+            <figcaption>Tratamentos</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/fliperama.avif" alt="Fliperama vintage disponível na barbearia" loading="lazy" />
+            <figcaption>Fliperama vintage</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/cerveja.avif" alt="Cerveja gelada servida aos clientes" loading="lazy" />
+            <figcaption>Cerveja gelada</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/chopp.avif" alt="Chopp na régua disponível na Chaplin Barbearia" loading="lazy" />
+            <figcaption>Chopp na régua</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== A EXPERIÊNCIA CHAPLIN ==================== -->
+    <!-- TROCAR IMAGEM: fundo desta seção usa gradiente escuro + imagem Unsplash (ver CSS .experience) -->
+    <section class="section experience" id="experiencia">
+      <div class="experience__overlay"></div>
+      <div class="container experience__content">
+        <span class="eyebrow reveal center">Como funciona por aqui</span>
+        <blockquote class="experience__quote reveal">
+          “Você não vem só cortar o cabelo. Vem desacelerar um pouco, bater um
+          papo e sair de bem com a vida.”
+        </blockquote>
+
+        <div class="experience__text">
+          <p class="reveal">
+            Seu tempo é curto, a gente sabe disso. Por isso caprichamos no clima
+            do lugar: dá pra conversar, tomar um café, uma cerveja ou só ficar no
+            silêncio de quem está em boas mãos. Você escolhe.
+          </p>
+          <p class="reveal">
+            Os barbeiros daqui levam a sério e gostam mesmo do que fazem. Dá pra
+            perceber isso no cuidado com cada cliente que senta na cadeira.
+          </p>
+          <p class="reveal">
+            No fim das contas, não é só sobre o corte. É sobre como você se sente
+            olhando no espelho e sobre aquele tempinho só seu no meio da semana
+            corrida.
+          </p>
+          <p class="reveal">
+            Mais do que uma barbearia, a Chaplin é aquele canto masculino pra
+            chamar de seu aqui em Brasília.
+          </p>
+        </div>
+
+        <div class="center reveal">
+          <button class="btn btn--primary js-whatsapp">
+            Agende seu horário
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEPOIMENTOS ==================== -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <span class="eyebrow reveal center">Depoimentos</span>
+        <h2 class="section__title center reveal">Quem já sentou na cadeira</h2>
+        <p class="section__intro reveal">
+          Melhor do que a gente falar bem de si mesmo é você ver o que os
+          clientes contam por aí. Uns comentários de quem já é de casa:
+        </p>
+
+        <div class="testimonials__grid">
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+            <blockquote>
+              “Atendimento nota dez e um espaço bem diferente das barbearias
+              comuns. Virou meu ponto fixo na Asa Sul, o acabamento é caprichado
+              demais.”
+            </blockquote>
+            <figcaption>— Ricardo M.</figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+            <blockquote>
+              “Não é só cortar o cabelo, é um programa. Os caras são muito bons e
+              o lugar é super confortável. Recomendo de olhos fechados.”
+            </blockquote>
+            <figcaption>— Paulo S.</figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+            <blockquote>
+              “Vim por indicação e já virei cliente. Cerveja gelada, fliperama,
+              papo bom e corte impecável. O que mais eu ia querer?”
+            </blockquote>
+            <figcaption>— André L.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ESTAMOS PRONTOS PARA TE RECEBER ==================== -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <h2 class="section__title center reveal">
+          Bora marcar seu horário?
+        </h2>
+
+        <div class="contact__text">
+          <p class="reveal">
+            Passa aqui pra conhecer a Chaplin de perto. Atendimento tranquilo, do
+            jeito que tem que ser, com toda a atenção no seu corte e na sua barba.
+          </p>
+          <p class="reveal">
+            Chama no WhatsApp e escolhe o melhor dia e horário. Seja aquele corte
+            rápido no fim do expediente ou o combo completo, você sai daqui novo
+            em folha (e provavelmente já marcando o próximo).
+          </p>
+        </div>
+
+        <div class="info">
+          <div class="info__item reveal">
+            <span class="info__icon" aria-hidden="true">📍</span>
+            <h3 class="info__label">Localização</h3>
+            <p>CLS 116 Bloco C Loja 15 — Asa Sul, Brasília</p>
+          </div>
+          <div class="info__item reveal">
+            <span class="info__icon" aria-hidden="true">📞</span>
+            <h3 class="info__label">Contato</h3>
+            <p><a href="tel:+5561981497363">(61) 98149-7363</a></p>
+          </div>
+          <div class="info__item reveal">
+            <span class="info__icon" aria-hidden="true">⏰</span>
+            <h3 class="info__label">Horário</h3>
+            <p>Segunda a sábado das 9h às 21h</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Chaplin Barbearia</p>
+      <div class="footer__actions">
+        <button class="btn btn--primary js-whatsapp">
+          Agende seu horário agora
+        </button>
+        <a
+          class="btn btn--outline"
+          href="https://www.instagram.com/chaplinbarbearia"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Siga no Instagram</a
+        >
+      </div>
+      <p class="footer__copy">
+        © 2026 Chaplin Barbearia — Asa Sul, Brasília. Todos os direitos
+        reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
