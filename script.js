@@ -82,11 +82,21 @@
 
   /* -----------------------------------------------------------
      4. Botões de agendamento -> WhatsApp em nova aba
-     Aplica-se a qualquer elemento com a classe .js-whatsapp
+     Aplica-se a qualquer elemento com a classe .js-whatsapp.
+     Dispara a conversão do Google Ads (gtag_report_conversion)
+     antes de abrir o WhatsApp em uma nova aba.
   ----------------------------------------------------------- */
   document.querySelectorAll(".js-whatsapp").forEach((el) => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
+
+      // Registra a conversão de clique no WhatsApp (se o gtag carregou).
+      // Chamamos sem URL para apenas enviar o evento; a navegação é feita
+      // logo abaixo em uma nova aba, sem sair da página atual.
+      if (typeof gtag_report_conversion === "function") {
+        gtag_report_conversion();
+      }
+
       window.open(WHATSAPP_URL, "_blank", "noopener,noreferrer");
     });
   });
